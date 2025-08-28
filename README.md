@@ -1,6 +1,6 @@
 # amora
 dating website
 <br>
-<body bgcolor="pink" text color="red">
+<b>
 creator- cheth
-</body>
+</b>
